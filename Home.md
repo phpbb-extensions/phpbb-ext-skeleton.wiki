@@ -8,7 +8,7 @@ The extension skeleton is a tool for extension developers. Its purpose is to kic
 * Create an extension skeleton (command line interface)
 
 ### Documentation
-* Extension packaging
-* Authors
-* Requirements
-* [Components](https://github.com/phpbb-extensions/phpbb-ext-skeleton/wiki/Components)
+* [Extension packaging](https://github.com/phpbb-extensions/phpbb-ext-skeleton/wiki/Documentation#extension-packaging)
+* [Authors](https://github.com/phpbb-extensions/phpbb-ext-skeleton/wiki/Documentation#authors)
+* [Requirements](https://github.com/phpbb-extensions/phpbb-ext-skeleton/wiki/Documentation#requirements)
+* [Components](https://github.com/phpbb-extensions/phpbb-ext-skeleton/wiki/Documentation#components)
