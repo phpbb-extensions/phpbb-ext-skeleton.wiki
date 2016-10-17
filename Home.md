@@ -3,9 +3,9 @@
 The extension skeleton is a tool for extension developers. Its purpose is to kick start your extension development projects.
 
 ### Usage
-* How to install
-* Create an extension skeleton (phpBB interface)
-* Create an extension skeleton (command line interface)
+* [How to install](https://github.com/phpbb-extensions/phpbb-ext-skeleton/wiki/Usage#how-to-install)
+* [Create an extension (phpBB interface)](https://github.com/phpbb-extensions/phpbb-ext-skeleton/wiki/Usage#create-an-extension-phpbb-interface)
+* [Create an extension (command line interface)](https://github.com/phpbb-extensions/phpbb-ext-skeleton/wiki/Usage#create-an-extension-command-line-interface)
 
 ### Documentation
 * [Extension packaging](https://github.com/phpbb-extensions/phpbb-ext-skeleton/wiki/Documentation#extension-packaging)
