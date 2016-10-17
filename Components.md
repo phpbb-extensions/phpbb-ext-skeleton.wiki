@@ -11,7 +11,7 @@
 * [Cron task](#cron-task)
 * [Notifications](#notifications)
 * [Tests (PHPUnit)](#tests-phpunit)
-* [Travis CI configuration](#test-execution-on-travis-ci)
+* [Travis CI configuration](#travis-ci-configuration)
 * [Build script (phing)](#build-script-phing)
 
 ## PHP event listeners
