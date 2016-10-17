@@ -157,6 +157,7 @@ including its migration, language, style and PHP files:
     │   │   └── ...
     │   ├── migrations                      # Dir containing migration files
     │   │   ├── install_ucp_module.php      # A migration installing the UCP module
+    │   │   ├── install_user_schema.php     # Contains changes used in the new module
     │   │   └── ...
     │   ├── styles                          # The styles dir
     │   │   ├── prosilver                   # Dir containing prosilver style files
