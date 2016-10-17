@@ -1,3 +1,15 @@
+# Extension packaging
+_Documentation coming soon_
+
+# Authors
+_Documentation coming soon_
+
+# Requirements
+_Documentation coming soon_
+
+# Components
+The default extension skeleton outputs just a license file and composer.json. Obviously this doesn't do anything. This section allows you to choose from a variety of typical components an extension could need, such as the files to create an ACP module, migrations, events, and tasks such as cron, CLI and notifications. The files generated for these components are simple yet fully working examples based off the ACME Demo extension. They are intended to give you a consistent and phpBB code-ready starting point, so you can focus more on writing your code and less on file structure and organization.
+
 * [PHP event listeners](#php-event-listeners)
 * [Styles listeners](styles-listeners)
 * [Administration control panel (ACP)](#administration-control-panel-acp)
