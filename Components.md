@@ -1,4 +1,3 @@
-# Components:
 * [PHP event listeners](#php-event-listeners)
 * [Styles listeners](styles-listeners)
 * [Administration control panel (ACP)](#administration-control-panel-acp)
