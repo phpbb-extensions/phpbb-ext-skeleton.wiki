@@ -10,7 +10,7 @@
 * [Console command](#console-command)
 * [Cron task](#cron-task)
 * [Notifications](#notifications)
-* [Tests (PHPUnit)](#phpunit-tests)
+* [Tests (PHPUnit)](#tests-phpunit)
 * [Travis CI configuration](#test-execution-on-travis-ci)
 * [Build script (phing)](#build-script-phing)
 
