@@ -6,7 +6,7 @@
 * [Database migration](#database-migration)
 * [Service](#service)
 * [Controller (front page)](#controller-front-page)
-* [Extension base (ext.php)](#extension-base-ext-php)
+* [Extension base (ext.php)](#extension-base-extphp)
 * [Console command](#console-command)
 * [Cron task](#cron-task)
 * [Notifications](#notifications)
