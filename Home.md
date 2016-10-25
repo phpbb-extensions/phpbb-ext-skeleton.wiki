@@ -1,6 +1,10 @@
 ## Welcome to the phpBB Extension Skeleton wiki!
 
-The extension skeleton is a tool for extension developers. Its purpose is to kick start your extension development projects.
+The extension skeleton is a tool for extension developers.
+Its purpose is to kick start your extension development projects.
+
+* [3.1.x Development Docs] (https://area51.phpbb.com/docs/dev/31x/#)
+* [3.2.x Development Docs] (https://area51.phpbb.com/docs/dev/32x/#)
 
 ### Usage
 * [How to install](https://github.com/phpbb-extensions/phpbb-ext-skeleton/wiki/Usage#how-to-install)
