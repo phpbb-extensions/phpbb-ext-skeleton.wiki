@@ -40,9 +40,9 @@ To create an extension, run:
 
     $ ./bin/phpbbcli.php extension:create
 
-You will be propmted to enter information about the extension you want to create.
+You will be prompted to enter information about the extension you want to create.
 
-A packaged ZIP file will be download to `phpBB/store/tmp-ext/`.
+A packaged ZIP file will be uploaded to `phpBB/store/tmp-ext/`.
 
 Unzip your extension skeleton and begin writing your own code. 📝
 
